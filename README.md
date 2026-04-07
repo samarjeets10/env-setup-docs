@@ -48,7 +48,6 @@ A clean directory tree for easy navigation:
 ```
 .
 ├── docs/
-│   ├── OS/              # Linux Kernel & OS Installation Guides
 │   ├── Virtualization/  # VM & Cloud Simulation Setup
 │   └── Containers/      # Docker & Container Orchestration
 ├── LICENSE              # MIT Permissive License
