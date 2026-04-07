@@ -45,9 +45,18 @@ Repository Structure
 
 A clean directory tree for easy navigation:
 
-Plaintext
+```
+.
+├── docs/
+│   ├── OS/              # Linux Kernel & OS Installation Guides
+│   ├── Virtualization/  # VM & Cloud Simulation Setup
+│   └── Containers/      # Docker & Container Orchestration
+├── LICENSE              # MIT Permissive License
+└── README.md            # Project Overview & Entry Point
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   .  ├── docs/  │   ├── OS/              # Linux Kernel & OS Installation Guides  │   ├── Virtualization/  # VM & Cloud Simulation Setup  │   └── Containers/      # Docker & Container Orchestration  ├── assets/              # Technical Diagrams & UI Screenshots  ├── LICENSE              # MIT Permissive License  └── README.md            # Project Overview & Entry Point   `
+```
+
+
 
 Design Principles
 -----------------
